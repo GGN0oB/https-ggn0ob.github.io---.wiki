@@ -1,1 +1,1 @@
-Welcome to the https-ggn0ob.github.io--- wiki!
+[Jordan game](https://sites.google.com/view/jordan-games/home?authuser=1)
